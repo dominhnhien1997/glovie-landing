@@ -1,7 +1,6 @@
 # Search engines are welcome; bulk scrapers and AI training crawlers are not.
 User-agent: *
 Allow: /
-Disallow: /api/
 
 User-agent: GPTBot
 User-agent: ChatGPT-User

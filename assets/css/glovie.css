@@ -370,3 +370,6 @@ header nav a{white-space:nowrap}
  .submenu a{padding:7px 0;border:0}.submenu span{display:none}.submenu strong{font-weight:400;font-size:14px;color:#0b2334!important}
  header .language-switch{margin:12px 0 0;align-self:flex-start}
 }
+.service-wide-row.quad .service-wide:nth-child(odd){border-left:1px solid #ded6ca}.service-wide-row.quad .service-wide:nth-child(n+3){border-top:0}.service-wide.is-new{background:#fffaf0}.service-wide.is-new:hover{background:#fff4e0}.service-wide .kicker .new{display:inline-block;margin-right:8px;padding:2px 7px;background:#0b2334;color:#ffa726;letter-spacing:.12em}@media(max-width:850px){.service-wide-row.quad .service-wide:nth-child(n+2){border-top:0}}
+.footer-links .fl-col{display:flex;flex-direction:column}.footer-links .fl-label{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#ffa726;font-weight:700;margin-bottom:6px}.footer-links{column-gap:56px}@media(max-width:600px){.footer-links{column-gap:22px}}
+.brand-pillars{margin:8px auto 22px;max-width:920px}.brand-pillars .eyebrow{margin-bottom:6px}.brand-pillars .brand-message{margin:6px auto 4px!important;text-align:center}.brand-parts{margin:14px 0 4px}.brand-parts .name-key{font-size:clamp(22px,2.2vw,26px)}
